@@ -4,5 +4,5 @@ name = sys.argv[1]
 rollno = sys.argv[2]
 print("file is ",file)
 print("name is", name)
-print("roll no is", rollno)
+print("rollno is", rollno)
  
